@@ -1,0 +1,66 @@
+09:55:18.568 [TBM] Device ID : 0c9b5199d0294ce6ba2bc131bf6eeaf3
+09:55:18.568 [TBM] VIN : VH_FOTAPOC_BF6EEAF3
+09:55:18.568 [TBM] SERVER_WS = wss://fota-server-v2-0.onrender.com/ws
+09:55:18.568 [TBM] DOWNLOAD_DIR = /home/admin/Downloads
+09:55:18.573 [CAPTURE] Started on eth0 filter='ether host ec:fa:03:00:cb:11 and not ether proto 0x88f7' file=/tmp/tbm_capture_20261120_095518.pcap
+09:55:18.577 [TBM] Connecting to FOTA Server...
+09:55:18.664 [CAPTURE] tcpdump: verbose output suppressed, use -v[v]... for full protocol decode
+09:55:18.664 [CAPTURE] tcpdump: listening on eth0, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+09:55:18.664 [CAPTURE] listening on eth0, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+09:55:33.683 [TBM] ERROR: timed out while waiting for handshake response
+09:55:33.683 [TBM] Disconnected from server
+09:55:33.683 [TBM] Close code : None
+09:55:33.683 [TBM] Close message : None
+09:55:33.683 [TBM] Connection lost.
+09:55:33.683 [TBM] Retrying in 5 seconds...
+09:55:38.683 [TBM] Connecting to FOTA Server...
+09:55:46.569 [TBM] Vehicle Bootup
+09:55:46.569 [TX -> SERVER] {"type": "register_request", "vin": "VH_FOTAPOC_BF6EEAF3"}
+09:55:46.569 [TBM] Connection request sent
+09:55:46.808 [RX <- SERVER] {"type": "challenge", "challenge": "9bef0e8ac2b4da89f357e1ec6518d7b2"}
+09:55:46.809 [TBM] [2026-11-20 09:55:46] SERVER RX: {"type": "challenge", "challenge": "9bef0e8ac2b4da89f357e1ec6518d7b2"}
+09:55:46.809 [TBM] Authentication Challenge Received
+09:55:46.809 [TX -> SERVER] {"type": "auth_response", "vin": "VH_FOTAPOC_BF6EEAF3", "response": "1a928a6401b794f890b2a2b98254f0d2244b4862b8267c74ef018ca1e2bac157"}
+09:55:47.046 [RX <- SERVER] {"type": "auth_passed"}
+09:55:47.046 [TBM] [2026-11-20 09:55:47] SERVER RX: {"type": "auth_passed"}
+09:55:47.046 [TBM] AUTHENTICATION PASSED
+09:55:47.046 [TBM] Waiting for approval...
+09:55:47.147 [RX <- SERVER] {"type": "approved"}
+09:55:47.147 [TBM] [2026-11-20 09:55:47] SERVER RX: {"type": "approved"}
+09:55:47.147 [TBM] VEHICLE CONNECTION APPROVED
+09:55:47.147 [TBM] Waiting for campaigns...
+09:55:56.570 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+09:56:06.570 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+09:56:16.570 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+09:56:26.571 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+09:56:36.571 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+09:56:46.571 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+09:56:56.572 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+09:57:06.572 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+09:57:16.572 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+09:57:26.573 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+09:57:26.591 [SGW] 09:57:26.260080 SGW -> 88:a2:9e:e3:57:b8 | EtherType 0x0000 | 60 bytes
+09:57:36.573 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+09:57:42.496 [SGW] 09:57:42.131957 SGW -> 88:a2:9e:e3:57:b8 | IPv4 0.0.0.0:0 -> 0.0.0.0:0 | UDP payload 18 | 60 bytes
+09:57:45.790 [SGW] 09:57:45.435870 SGW -> 88:a2:9e:e3:57:b8 | IPv4 0.0.0.0:0 -> 0.0.0.0:0 | UDP payload 18 | 60 bytes
+09:57:46.573 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+09:57:50.291 [SGW] 09:57:49.939680 SGW -> 88:a2:9e:e3:57:b8 | EtherType 0x0000 | 60 bytes
+09:57:52.490 [SGW] 09:57:52.099866 SGW -> 88:a2:9e:e3:57:b8 | EtherType 0x0000 | 60 bytes
+09:57:53.990 [SGW] 09:57:53.595797 SGW -> 88:a2:9e:e3:57:b8 | EtherType 0x0000 | 60 bytes
+09:57:56.573 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+09:57:59.290 [SGW] 09:57:58.987958 SGW -> 88:a2:9e:e3:57:b8 | IPv4 0.0.0.0 -> 0.0.0.0 | IP protocol 46 | 60 bytes
+09:58:06.574 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+09:58:16.574 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+09:58:26.574 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+09:58:36.575 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+09:58:40.955 [TBM] Disconnected from server
+09:58:40.956 [TBM] Close code : 1000
+09:58:40.956 [TBM] Close message :
+09:58:40.958 [CAPTURE] 7 packets captured
+09:58:40.958 [CAPTURE] 7 packets received by filter
+09:58:40.959 [CAPTURE] 0 packets dropped by kernel
+09:58:40.959 [CAPTURE] 7 packets captured
+09:58:40.959 [CAPTURE] 7 packets received by filter
+09:58:40.959 [CAPTURE] 0 packets dropped by kernel
+09:58:40.989 [CAPTURE] Stopped. SGW packets seen: 7
+09:58:57.034 [CAPTURE] editcap not found; capture saved in pcap format
