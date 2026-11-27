@@ -1,0 +1,118 @@
+15:44:04.081 [TBM] Device ID : 0c9b5199d0294ce6ba2bc131bf6eeaf3
+15:44:04.081 [TBM] VIN : VH_FOTAPOC_BF6EEAF3
+15:44:04.081 [TBM] SERVER_WS = wss://fota-server-v2-0.onrender.com/ws
+15:44:04.081 [TBM] DOWNLOAD_DIR = /home/admin/Downloads
+15:44:04.085 [TBM] [15:44:04] No TLS listener: provide --cert and --key to accept TLS
+15:44:04.092 [CAPTURE] Started on eth0 filter='ether host ec:fa:03:00:cb:11 and not ether proto 0x88f7' file=/tmp/tbm_capture_20261127_154404.pcap
+15:44:04.095 [TBM] Connecting to FOTA Server...
+15:44:04.099 [TBM] [15:44:04] DNS: certmanager.stage.nafta.fcagsdp.com -> 10.187.104.92
+15:44:04.099 [TBM] [15:44:04] Capture: sgw-network-20261127-154404-8594.pcap
+15:44:04.101 [TBM] [15:44:04] Capture and DNS must start successfully; watch for their error messages.
+15:44:04.107 [CAPTURE] tcpdump: listening on eth0, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+15:44:04.175 [CAPTURE] tcpdump: verbose output suppressed, use -v[v]... for full protocol decode
+15:44:04.176 [CAPTURE] listening on eth0, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+15:44:04.898 [TBM] Vehicle Bootup
+15:44:04.898 [TX -> SERVER] {"type": "register_request", "vin": "VH_FOTAPOC_BF6EEAF3"}
+15:44:04.898 [TBM] Connection request sent
+15:44:05.102 [TBM] [15:44:05] Waiting for SGW traffic; press Ctrl+C to stop.
+15:44:05.125 [RX <- SERVER] {"type": "challenge", "challenge": "721913fa4d13b7c14df2930a1d4c8dbf"}
+15:44:05.125 [TBM] [2026-11-27 15:44:05] SERVER RX: {"type": "challenge", "challenge": "721913fa4d13b7c14df2930a1d4c8dbf"}
+15:44:05.125 [TBM] Authentication Challenge Received
+15:44:05.125 [TX -> SERVER] {"type": "auth_response", "vin": "VH_FOTAPOC_BF6EEAF3", "response": "c463fcffd8d8b490a44f71065ac5115d070e1794cfdb9a336e3a4a0ff22c62ce"}
+15:44:05.482 [RX <- SERVER] {"type": "auth_passed"}
+15:44:05.482 [TBM] [2026-11-27 15:44:05] SERVER RX: {"type": "auth_passed"}
+15:44:05.482 [TBM] AUTHENTICATION PASSED
+15:44:05.482 [TBM] Waiting for approval...
+15:44:05.578 [RX <- SERVER] {"type": "approved"}
+15:44:05.578 [TBM] [2026-11-27 15:44:05] SERVER RX: {"type": "approved"}
+15:44:05.578 [TBM] VEHICLE CONNECTION APPROVED
+15:44:05.578 [TBM] Waiting for campaigns...
+15:44:14.898 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+15:44:24.899 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+15:44:29.187 [TBM] [15:44:29] DNS reply: certmanager.stage.nafta.fcagsdp.com -> 10.187.104.92 (TTL 300)
+15:44:29.194 [SGW] 15:44:29.186415 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:127 -> 192.168.4.35:53 | UDP payload 53 | DNS | 95 bytes
+15:44:29.294 [SGW] 15:44:29.187332 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.4.35:53 -> 192.168.4.112:127 | UDP payload 69 | DNS | 111 bytes
+15:44:29.594 [SGW] 15:44:29.217369 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:40399 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:44:30.094 [SGW] 15:44:29.721407 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:40399 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:44:30.594 [SGW] 15:44:30.225933 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:40399 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:44:31.094 [SGW] 15:44:30.730707 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:40399 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:44:31.594 [SGW] 15:44:31.235392 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:40399 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:44:32.094 [SGW] 15:44:31.740165 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:40399 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:44:32.594 [SGW] 15:44:32.245445 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:40399 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:44:33.094 [SGW] 15:44:32.750761 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:40399 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:44:33.594 [SGW] 15:44:33.255701 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:40399 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:44:34.094 [SGW] 15:44:33.760696 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:40399 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:44:34.899 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+15:44:39.341 [TBM] [15:44:39] DNS reply: certmanager.stage.nafta.fcagsdp.com -> 10.187.104.92 (TTL 300)
+15:44:39.394 [SGW] 15:44:39.340418 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:127 -> 192.168.4.35:53 | UDP payload 53 | DNS | 95 bytes
+15:44:39.394 [SGW] 15:44:39.341211 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.4.35:53 -> 192.168.4.112:127 | UDP payload 69 | DNS | 111 bytes
+15:44:39.694 [SGW] 15:44:39.381525 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:37681 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:44:40.194 [SGW] 15:44:39.885728 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:37681 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:44:40.694 [SGW] 15:44:40.390619 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:37681 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:44:41.294 [SGW] 15:44:40.895499 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:37681 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:44:41.794 [SGW] 15:44:41.400674 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:37681 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:44:42.294 [SGW] 15:44:41.905370 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:37681 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:44:42.794 [SGW] 15:44:42.410671 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:37681 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:44:43.294 [SGW] 15:44:42.915329 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:37681 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:44:43.794 [SGW] 15:44:43.420348 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:37681 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:44:44.294 [SGW] 15:44:43.925074 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:37681 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:44:44.899 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+15:44:54.900 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+15:45:04.900 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+15:45:14.900 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+15:45:24.900 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+15:45:34.901 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+15:45:44.901 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+15:45:54.901 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+15:46:04.902 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+15:46:14.902 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+15:46:24.902 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+15:46:34.903 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+15:46:44.903 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+15:46:54.903 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+15:47:04.904 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+15:47:14.904 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+15:47:22.815 [TBM] [15:47:22] DNS reply: certmanager.stage.nafta.fcagsdp.com -> 10.187.104.92 (TTL 300)
+15:47:22.894 [SGW] 15:47:22.814725 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:127 -> 192.168.4.35:53 | UDP payload 53 | DNS | 95 bytes
+15:47:22.894 [SGW] 15:47:22.815422 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.4.35:53 -> 192.168.4.112:127 | UDP payload 69 | DNS | 111 bytes
+15:47:23.194 [SGW] 15:47:22.845738 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:48909 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:47:23.694 [SGW] 15:47:23.349791 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:48909 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:47:24.194 [SGW] 15:47:23.854944 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:48909 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:47:24.694 [SGW] 15:47:24.359583 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:48909 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:47:24.904 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+15:47:25.194 [SGW] 15:47:24.864750 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:48909 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:47:25.694 [SGW] 15:47:25.369606 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:48909 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:47:26.194 [SGW] 15:47:25.874795 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:48909 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:47:26.694 [SGW] 15:47:26.379637 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:48909 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:47:27.194 [SGW] 15:47:26.884595 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:48909 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:47:27.694 [SGW] 15:47:27.390099 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:48909 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:47:32.968 [TBM] [15:47:32] DNS reply: certmanager.stage.nafta.fcagsdp.com -> 10.187.104.92 (TTL 300)
+15:47:32.994 [SGW] 15:47:32.968282 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:127 -> 192.168.4.35:53 | UDP payload 53 | DNS | 95 bytes
+15:47:33.094 [SGW] 15:47:32.969024 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.4.35:53 -> 192.168.4.112:127 | UDP payload 69 | DNS | 111 bytes
+15:47:33.394 [SGW] 15:47:33.009417 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:42155 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:47:33.894 [SGW] 15:47:33.514162 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:42155 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:47:34.394 [SGW] 15:47:34.019000 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:42155 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:47:34.894 [SGW] 15:47:34.523834 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:42155 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:47:34.904 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+15:47:35.394 [SGW] 15:47:35.028389 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:42155 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:47:35.894 [SGW] 15:47:35.533162 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:42155 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:47:36.394 [SGW] 15:47:36.038219 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:42155 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:47:36.894 [SGW] 15:47:36.543256 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:42155 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:47:37.394 [SGW] 15:47:37.048093 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:42155 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:47:37.894 [SGW] 15:47:37.553329 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:42155 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+15:47:44.905 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+15:47:54.905 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+15:48:04.905 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+15:48:08.413 [TBM] [15:48:08] Capture location: sgw-network-20261127-154404-8594.pcap
+15:48:08.643 [TBM] Disconnected from server
+15:48:08.643 [TBM] Close code : None
+15:48:08.643 [TBM] Close message : None
+15:48:08.643 [CAPTURE] 48 packets captured
+15:48:08.643 [CAPTURE] 48 packets captured
+15:48:08.644 [CAPTURE] 48 packets received by filter
+15:48:08.644 [CAPTURE] 48 packets received by filter
+15:48:08.644 [CAPTURE] 0 packets dropped by kernel
+15:48:08.644 [CAPTURE] 0 packets dropped by kernel
+15:48:08.707 [CAPTURE] Stopped. SGW packets seen: 48
+15:48:18.579 [CAPTURE] editcap not found; capture saved in pcap format
+15:48:19.069 [CAPTURE] Server upload failed: HTTPError: 400 Client Error: Bad Request for url: https://fota-server-v2-0.onrender.com/upload_capture
