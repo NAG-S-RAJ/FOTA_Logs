@@ -1,0 +1,65 @@
+10:14:32.969 [TBM] Device ID : 0c9b5199d0294ce6ba2bc131bf6eeaf3
+10:14:32.969 [TBM] VIN : VH_FOTAPOC_BF6EEAF3
+10:14:32.969 [TBM] SERVER_WS = wss://fota-server-v2-0.onrender.com/ws
+10:14:32.969 [TBM] DOWNLOAD_DIR = /home/admin/Downloads
+10:14:32.972 [TBM] [10:14:32] No TLS listener: provide --cert and --key to accept TLS
+10:14:32.983 [CAPTURE] Started on eth0 filter='ether host ec:fa:03:00:cb:11 and not ether proto 0x88f7' file=/tmp/tbm_capture_20261130_101432.pcap
+10:14:32.983 [CAPTURE] tcpdump: verbose output suppressed, use -v[v]... for full protocol decode
+10:14:32.983 [CAPTURE] listening on eth0, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+10:14:32.984 [TBM] Connecting to FOTA Server...
+10:14:32.994 [TBM] [10:14:32] DNS: certmanager.stage.nafta.fcagsdp.com -> 10.187.104.92
+10:14:32.994 [TBM] [10:14:32] Capture: sgw-network-20261130-101432-3418.pcap
+10:14:32.994 [TBM] [10:14:32] Capture and DNS must start successfully; watch for their error messages.
+10:14:33.161 [CAPTURE] tcpdump: listening on eth0, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+10:14:33.994 [TBM] [10:14:33] Waiting for SGW traffic; press Ctrl+C to stop.
+10:14:34.033 [TBM] Vehicle Bootup
+10:14:34.033 [TX -> SERVER] {"type": "register_request", "vin": "VH_FOTAPOC_BF6EEAF3"}
+10:14:34.033 [TBM] Connection request sent
+10:14:34.256 [RX <- SERVER] {"type": "challenge", "challenge": "e591a1a593f1b8f490a6d3c8985f905f"}
+10:14:34.256 [TBM] [2026-11-30 10:14:34] SERVER RX: {"type": "challenge", "challenge": "e591a1a593f1b8f490a6d3c8985f905f"}
+10:14:34.256 [TBM] Authentication Challenge Received
+10:14:34.256 [TX -> SERVER] {"type": "auth_response", "vin": "VH_FOTAPOC_BF6EEAF3", "response": "fc6e5c6e55d47596d08264e77745e798c96bf51992fec8c3196cf005c26dc203"}
+10:14:34.488 [RX <- SERVER] {"type": "auth_passed"}
+10:14:34.488 [TBM] [2026-11-30 10:14:34] SERVER RX: {"type": "auth_passed"}
+10:14:34.488 [TBM] AUTHENTICATION PASSED
+10:14:34.488 [TBM] Waiting for approval...
+10:14:34.596 [RX <- SERVER] {"type": "approved"}
+10:14:34.596 [TBM] [2026-11-30 10:14:34] SERVER RX: {"type": "approved"}
+10:14:34.596 [TBM] VEHICLE CONNECTION APPROVED
+10:14:34.596 [TBM] Waiting for campaigns...
+10:14:44.033 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+10:14:50.311 [TBM] [10:14:50] DNS reply: certmanager.stage.nafta.fcagsdp.com -> 10.187.104.92 (TTL 300)
+10:14:50.378 [SGW] 10:14:50.310954 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:127 -> 192.168.4.35:53 | UDP payload 53 | DNS | 95 bytes
+10:14:50.378 [SGW] 10:14:50.311921 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.4.35:53 -> 192.168.4.112:127 | UDP payload 69 | DNS | 111 bytes
+10:14:50.378 [SGW] 10:14:50.341929 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:48909 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+10:14:50.678 [SGW] 10:14:50.341968 ec:fa:03:00:c6:11 -> SGW | IPv4 10.187.104.92:443 -> 192.168.4.112:48909 | TCP [ACK,RST] payload 0 | 54 bytes
+10:14:54.034 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+10:15:00.458 [TBM] [10:15:00] DNS reply: certmanager.stage.nafta.fcagsdp.com -> 10.187.104.92 (TTL 300)
+10:15:00.478 [SGW] 10:15:00.457533 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:127 -> 192.168.4.35:53 | UDP payload 53 | DNS | 95 bytes
+10:15:00.578 [SGW] 10:15:00.458377 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.4.35:53 -> 192.168.4.112:127 | UDP payload 69 | DNS | 111 bytes
+10:15:00.578 [SGW] 10:15:00.498649 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:42155 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+10:15:00.878 [SGW] 10:15:00.498686 ec:fa:03:00:c6:11 -> SGW | IPv4 10.187.104.92:443 -> 192.168.4.112:42155 | TCP [ACK,RST] payload 0 | 54 bytes
+10:15:04.034 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+10:15:14.034 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+10:15:24.035 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+10:15:34.035 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+10:15:44.035 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+10:15:54.036 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+10:16:04.036 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+10:16:14.036 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+10:16:24.037 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+10:16:34.037 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+10:16:44.037 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+10:16:47.155 [TBM] [10:16:47] Capture location: sgw-network-20261130-101432-3418.pcap
+10:16:47.388 [CAPTURE] 8 packets captured
+10:16:47.388 [CAPTURE] 8 packets captured
+10:16:47.389 [TBM] Disconnected from server
+10:16:47.389 [TBM] Close code : None
+10:16:47.389 [TBM] Close message : None
+10:16:47.390 [CAPTURE] 8 packets received by filter
+10:16:47.390 [CAPTURE] 0 packets dropped by kernel
+10:16:47.390 [CAPTURE] 8 packets received by filter
+10:16:47.390 [CAPTURE] 0 packets dropped by kernel
+10:16:47.436 [CAPTURE] Stopped. SGW packets seen: 8
+10:18:38.356 [CAPTURE] editcap not found; capture saved in pcap format
+10:18:38.938 [CAPTURE] Server upload failed: HTTPError: 400 Client Error: Bad Request for url: https://fota-server-v2-0.onrender.com/upload_capture
