@@ -1,0 +1,126 @@
+11:34:07.306 [TBM] Device ID : 0c9b5199d0294ce6ba2bc131bf6eeaf3
+11:34:07.306 [TBM] VIN : VH_FOTAPOC_BF6EEAF3
+11:34:07.306 [TBM] SERVER_WS = wss://fota-server-v2-0.onrender.com/ws
+11:34:07.306 [TBM] DOWNLOAD_DIR = /home/admin/Downloads
+11:34:07.519 [SGW] DNS responder ready on 192.168.4.35:53: certmanager.stage.nafta.fcagsdp.com -> 10.187.104.92
+11:34:07.519 [SGW] TCP-only listener ready on 10.187.104.92:443; TLS will not complete
+11:34:07.519 [SGW] SGW network capture: sgw-network-20261130-113407-4781.pcap
+11:34:07.522 [CAPTURE] Started on eth0 filter='ether host ec:fa:03:00:cb:11 and not ether proto 0x88f7' file=/tmp/tbm_capture_20261130_113407.pcap
+11:34:07.523 [TBM] Connecting to FOTA Server...
+11:34:07.731 [CAPTURE] tcpdump: verbose output suppressed, use -v[v]... for full protocol decode
+11:34:07.731 [CAPTURE] tcpdump: listening on eth0, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+11:34:07.732 [CAPTURE] listening on eth0, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+11:34:08.463 [TBM] Vehicle Bootup
+11:34:08.463 [TX -> SERVER] {"type": "register_request", "vin": "VH_FOTAPOC_BF6EEAF3"}
+11:34:08.463 [TBM] Connection request sent
+11:34:08.687 [RX <- SERVER] {"type": "challenge", "challenge": "63deb8121d2e6fb5eb52a3fc40d6f091"}
+11:34:08.687 [TBM] [2026-11-30 11:34:08] SERVER RX: {"type": "challenge", "challenge": "63deb8121d2e6fb5eb52a3fc40d6f091"}
+11:34:08.687 [TBM] Authentication Challenge Received
+11:34:08.687 [TX -> SERVER] {"type": "auth_response", "vin": "VH_FOTAPOC_BF6EEAF3", "response": "ece51801b3c98c3c417741ba39e6eb569c59e094413848a2a6402f7c918e604a"}
+11:34:08.913 [RX <- SERVER] {"type": "auth_passed"}
+11:34:08.913 [TBM] [2026-11-30 11:34:08] SERVER RX: {"type": "auth_passed"}
+11:34:08.913 [TBM] AUTHENTICATION PASSED
+11:34:08.914 [TBM] Waiting for approval...
+11:34:09.029 [RX <- SERVER] {"type": "approved"}
+11:34:09.029 [TBM] [2026-11-30 11:34:09] SERVER RX: {"type": "approved"}
+11:34:09.029 [TBM] VEHICLE CONNECTION APPROVED
+11:34:09.030 [TBM] Waiting for campaigns...
+11:34:18.463 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+11:34:28.464 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+11:34:29.906 [SGW] DNS reply: certmanager.stage.nafta.fcagsdp.com -> 10.187.104.92 (TTL 300)
+11:34:29.925 [SGW] 11:34:29.905924 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:127 -> 192.168.4.35:53 | UDP payload 53 | DNS | 95 bytes
+11:34:29.937 [SGW] TCP 3-way handshake complete with 192.168.4.112:59234; TLS is not enabled
+11:34:29.937 [SGW] Received data consistent with a TLS ClientHello; no TLS response was sent
+11:34:30.025 [SGW] 11:34:29.906870 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.4.35:53 -> 192.168.4.112:127 | UDP payload 69 | DNS | 111 bytes
+11:34:30.025 [SGW] 11:34:29.936891 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:59234 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+11:34:30.025 [SGW] 11:34:29.936929 ec:fa:03:00:c6:11 -> SGW | IPv4 10.187.104.92:443 -> 192.168.4.112:59234 | TCP [SYN,ACK] payload 0 | 58 bytes
+11:34:30.025 [SGW] 11:34:29.937060 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:59234 -> 10.187.104.92:443 | TCP [ACK] payload 0 | 60 bytes
+11:34:30.025 [SGW] 11:34:29.937195 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:59234 -> 10.187.104.92:443 | TCP [ACK] payload 80 | TLS ClientHello (record header observed) | 134 bytes
+11:34:30.325 [SGW] 11:34:29.937207 ec:fa:03:00:c6:11 -> SGW | IPv4 10.187.104.92:443 -> 192.168.4.112:59234 | TCP [ACK] payload 0 | 54 bytes
+11:34:35.025 [SGW] 11:34:34.992132 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:59234 -> 10.187.104.92:443 | TCP [ACK] payload 1 | HTTPS | 60 bytes
+11:34:35.325 [SGW] 11:34:34.992157 ec:fa:03:00:c6:11 -> SGW | IPv4 10.187.104.92:443 -> 192.168.4.112:59234 | TCP [ACK] payload 0 | 54 bytes
+11:34:38.464 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+11:34:40.076 [SGW] DNS reply: certmanager.stage.nafta.fcagsdp.com -> 10.187.104.92 (TTL 300)
+11:34:40.125 [SGW] 11:34:40.046034 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:59234 -> 10.187.104.92:443 | TCP [ACK] payload 7 | HTTPS | 61 bytes
+11:34:40.125 [SGW] 11:34:40.046063 ec:fa:03:00:c6:11 -> SGW | IPv4 10.187.104.92:443 -> 192.168.4.112:59234 | TCP [ACK] payload 0 | 54 bytes
+11:34:40.125 [SGW] 11:34:40.046207 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:59234 -> 10.187.104.92:443 | TCP [ACK,FIN] payload 0 | 60 bytes
+11:34:40.125 [SGW] 11:34:40.046249 ec:fa:03:00:c6:11 -> SGW | IPv4 10.187.104.92:443 -> 192.168.4.112:59234 | TCP [ACK,FIN] payload 0 | 54 bytes
+11:34:40.125 [SGW] 11:34:40.046377 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:59234 -> 10.187.104.92:443 | TCP [ACK] payload 0 | 60 bytes
+11:34:40.125 [SGW] 11:34:40.075980 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:127 -> 192.168.4.35:53 | UDP payload 53 | DNS | 95 bytes
+11:34:40.147 [SGW] TCP 3-way handshake complete with 192.168.4.112:42248; TLS is not enabled
+11:34:40.147 [SGW] Received data consistent with a TLS ClientHello; no TLS response was sent
+11:34:40.225 [SGW] 11:34:40.076686 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.4.35:53 -> 192.168.4.112:127 | UDP payload 69 | DNS | 111 bytes
+11:34:40.225 [SGW] 11:34:40.147392 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:42248 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+11:34:40.225 [SGW] 11:34:40.147428 ec:fa:03:00:c6:11 -> SGW | IPv4 10.187.104.92:443 -> 192.168.4.112:42248 | TCP [SYN,ACK] payload 0 | 58 bytes
+11:34:40.225 [SGW] 11:34:40.147567 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:42248 -> 10.187.104.92:443 | TCP [ACK] payload 0 | 60 bytes
+11:34:40.225 [SGW] 11:34:40.147707 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:42248 -> 10.187.104.92:443 | TCP [ACK] payload 80 | TLS ClientHello (record header observed) | 134 bytes
+11:34:40.525 [SGW] 11:34:40.147723 ec:fa:03:00:c6:11 -> SGW | IPv4 10.187.104.92:443 -> 192.168.4.112:42248 | TCP [ACK] payload 0 | 54 bytes
+11:34:45.225 [SGW] 11:34:45.202399 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:42248 -> 10.187.104.92:443 | TCP [ACK] payload 1 | HTTPS | 60 bytes
+11:34:45.525 [SGW] 11:34:45.202424 ec:fa:03:00:c6:11 -> SGW | IPv4 10.187.104.92:443 -> 192.168.4.112:42248 | TCP [ACK] payload 0 | 54 bytes
+11:34:48.464 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+11:34:50.325 [SGW] 11:34:50.256011 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:42248 -> 10.187.104.92:443 | TCP [ACK] payload 7 | HTTPS | 61 bytes
+11:34:50.325 [SGW] 11:34:50.256042 ec:fa:03:00:c6:11 -> SGW | IPv4 10.187.104.92:443 -> 192.168.4.112:42248 | TCP [ACK] payload 0 | 54 bytes
+11:34:50.325 [SGW] 11:34:50.256194 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:42248 -> 10.187.104.92:443 | TCP [ACK,FIN] payload 0 | 60 bytes
+11:34:50.325 [SGW] 11:34:50.256252 ec:fa:03:00:c6:11 -> SGW | IPv4 10.187.104.92:443 -> 192.168.4.112:42248 | TCP [ACK,FIN] payload 0 | 54 bytes
+11:34:50.625 [SGW] 11:34:50.256389 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:42248 -> 10.187.104.92:443 | TCP [ACK] payload 0 | 60 bytes
+11:34:58.465 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+11:35:08.465 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+11:35:18.465 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+11:35:28.466 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+11:35:38.466 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+11:35:48.466 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+11:35:58.467 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+11:36:08.467 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+11:36:18.467 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+11:36:28.468 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+11:36:38.468 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+11:36:43.677 [SGW] DNS reply: certmanager.stage.nafta.fcagsdp.com -> 10.187.104.92 (TTL 300)
+11:36:43.708 [SGW] TCP 3-way handshake complete with 192.168.4.112:48909; TLS is not enabled
+11:36:43.708 [SGW] Received data consistent with a TLS ClientHello; no TLS response was sent
+11:36:43.725 [SGW] 11:36:43.677199 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:127 -> 192.168.4.35:53 | UDP payload 53 | DNS | 95 bytes
+11:36:43.725 [SGW] 11:36:43.677718 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.4.35:53 -> 192.168.4.112:127 | UDP payload 69 | DNS | 111 bytes
+11:36:43.725 [SGW] 11:36:43.708213 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:48909 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+11:36:43.725 [SGW] 11:36:43.708245 ec:fa:03:00:c6:11 -> SGW | IPv4 10.187.104.92:443 -> 192.168.4.112:48909 | TCP [SYN,ACK] payload 0 | 58 bytes
+11:36:43.725 [SGW] 11:36:43.708388 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:48909 -> 10.187.104.92:443 | TCP [ACK] payload 0 | 60 bytes
+11:36:43.725 [SGW] 11:36:43.708521 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:48909 -> 10.187.104.92:443 | TCP [ACK] payload 80 | TLS ClientHello (record header observed) | 134 bytes
+11:36:44.025 [SGW] 11:36:43.708535 ec:fa:03:00:c6:11 -> SGW | IPv4 10.187.104.92:443 -> 192.168.4.112:48909 | TCP [ACK] payload 0 | 54 bytes
+11:36:48.468 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+11:36:48.825 [SGW] 11:36:48.763744 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:48909 -> 10.187.104.92:443 | TCP [ACK] payload 1 | HTTPS | 60 bytes
+11:36:49.125 [SGW] 11:36:48.763768 ec:fa:03:00:c6:11 -> SGW | IPv4 10.187.104.92:443 -> 192.168.4.112:48909 | TCP [ACK] payload 0 | 54 bytes
+11:36:53.825 [SGW] 11:36:53.818342 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:48909 -> 10.187.104.92:443 | TCP [ACK] payload 7 | HTTPS | 61 bytes
+11:36:53.825 [SGW] 11:36:53.818372 ec:fa:03:00:c6:11 -> SGW | IPv4 10.187.104.92:443 -> 192.168.4.112:48909 | TCP [ACK] payload 0 | 54 bytes
+11:36:53.825 [SGW] 11:36:53.818519 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:48909 -> 10.187.104.92:443 | TCP [ACK,FIN] payload 0 | 60 bytes
+11:36:53.825 [SGW] 11:36:53.818551 ec:fa:03:00:c6:11 -> SGW | IPv4 10.187.104.92:443 -> 192.168.4.112:48909 | TCP [ACK,FIN] payload 0 | 54 bytes
+11:36:53.848 [SGW] DNS reply: certmanager.stage.nafta.fcagsdp.com -> 10.187.104.92 (TTL 300)
+11:36:53.920 [SGW] TCP 3-way handshake complete with 192.168.4.112:55510; TLS is not enabled
+11:36:53.920 [SGW] Received data consistent with a TLS ClientHello; no TLS response was sent
+11:36:53.925 [SGW] 11:36:53.818689 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:48909 -> 10.187.104.92:443 | TCP [ACK] payload 0 | 60 bytes
+11:36:53.925 [SGW] 11:36:53.848352 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:127 -> 192.168.4.35:53 | UDP payload 53 | DNS | 95 bytes
+11:36:53.925 [SGW] 11:36:53.848965 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.4.35:53 -> 192.168.4.112:127 | UDP payload 69 | DNS | 111 bytes
+11:36:53.925 [SGW] 11:36:53.919784 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:55510 -> 10.187.104.92:443 | TCP [SYN] payload 0 | 60 bytes
+11:36:53.925 [SGW] 11:36:53.919820 ec:fa:03:00:c6:11 -> SGW | IPv4 10.187.104.92:443 -> 192.168.4.112:55510 | TCP [SYN,ACK] payload 0 | 58 bytes
+11:36:53.925 [SGW] 11:36:53.919949 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:55510 -> 10.187.104.92:443 | TCP [ACK] payload 0 | 60 bytes
+11:36:53.925 [SGW] 11:36:53.920087 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:55510 -> 10.187.104.92:443 | TCP [ACK] payload 80 | TLS ClientHello (record header observed) | 134 bytes
+11:36:54.226 [SGW] 11:36:53.920102 ec:fa:03:00:c6:11 -> SGW | IPv4 10.187.104.92:443 -> 192.168.4.112:55510 | TCP [ACK] payload 0 | 54 bytes
+11:36:58.468 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+11:36:59.025 [SGW] 11:36:58.975245 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:55510 -> 10.187.104.92:443 | TCP [ACK] payload 1 | HTTPS | 60 bytes
+11:36:59.325 [SGW] 11:36:58.975271 ec:fa:03:00:c6:11 -> SGW | IPv4 10.187.104.92:443 -> 192.168.4.112:55510 | TCP [ACK] payload 0 | 54 bytes
+11:37:04.125 [SGW] 11:37:04.030578 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:55510 -> 10.187.104.92:443 | TCP [ACK] payload 7 | HTTPS | 61 bytes
+11:37:04.125 [SGW] 11:37:04.030607 ec:fa:03:00:c6:11 -> SGW | IPv4 10.187.104.92:443 -> 192.168.4.112:55510 | TCP [ACK] payload 0 | 54 bytes
+11:37:04.125 [SGW] 11:37:04.030754 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:55510 -> 10.187.104.92:443 | TCP [ACK,FIN] payload 0 | 60 bytes
+11:37:04.125 [SGW] 11:37:04.030791 ec:fa:03:00:c6:11 -> SGW | IPv4 10.187.104.92:443 -> 192.168.4.112:55510 | TCP [ACK,FIN] payload 0 | 54 bytes
+11:37:04.425 [SGW] 11:37:04.030922 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:55510 -> 10.187.104.92:443 | TCP [ACK] payload 0 | 60 bytes
+11:37:08.469 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+11:37:18.469 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+11:37:25.642 [TBM] Disconnected from server
+11:37:25.643 [CAPTURE] 56 packets captured
+11:37:25.643 [TBM] Close code : None
+11:37:25.643 [CAPTURE] 56 packets captured
+11:37:25.643 [TBM] Close message : None
+11:37:25.643 [CAPTURE] 56 packets received by filter
+11:37:25.643 [CAPTURE] 0 packets dropped by kernel
+11:37:25.643 [CAPTURE] 56 packets received by filter
+11:37:25.643 [CAPTURE] 0 packets dropped by kernel
+11:37:25.706 [CAPTURE] Stopped. SGW packets seen: 56
+11:37:51.100 [CAPTURE] editcap not found; capture saved in pcap format
+11:37:51.633 [CAPTURE] Server upload failed: HTTPError: 400 Client Error: Bad Request for url: https://fota-server-v2-0.onrender.com/upload_capture
