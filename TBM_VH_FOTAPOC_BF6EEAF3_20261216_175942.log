@@ -1,0 +1,127 @@
+17:59:42.060 [TBM] Device ID : 0c9b5199d0294ce6ba2bc131bf6eeaf3
+17:59:42.060 [TBM] VIN : VH_FOTAPOC_BF6EEAF3
+17:59:42.060 [TBM] SERVER_WS = wss://fota-server-v2-0.onrender.com/ws
+17:59:42.060 [TBM] DOWNLOAD_DIR = /home/admin/Downloads
+17:59:42.266 [SGW] DNS responder ready on 192.168.1.100:53: certmanager.stage.nafta.fcagsdp.com -> 10.187.104.92
+17:59:42.266 [SGW] TCP-only listener ready on 192.168.1.100:443; TLS will not complete
+17:59:42.266 [SGW] SGW network capture: sgw-network-20261216-175942-3499.pcap
+17:59:42.269 [CAPTURE] Started on eth0 filter='ether host ec:fa:03:00:cb:11 and not ether proto 0x88f7' file=/tmp/tbm_capture_20261216_175942.pcap
+17:59:42.270 [TBM] Connecting to FOTA Server...
+17:59:42.446 [CAPTURE] tcpdump: verbose output suppressed, use -v[v]... for full protocol decode
+17:59:42.446 [CAPTURE] tcpdump: listening on eth0, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+17:59:42.446 [CAPTURE] listening on eth0, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+17:59:43.562 [TBM] Vehicle Bootup
+17:59:43.562 [TX -> SERVER] {"type": "register_request", "vin": "VH_FOTAPOC_BF6EEAF3"}
+17:59:43.562 [TBM] Connection request sent
+17:59:43.801 [RX <- SERVER] {"type": "challenge", "challenge": "2b4dcf9da44ec94e4b9c2cca66af0936"}
+17:59:43.801 [TBM] [2026-12-16 17:59:43] SERVER RX: {"type": "challenge", "challenge": "2b4dcf9da44ec94e4b9c2cca66af0936"}
+17:59:43.801 [TBM] Authentication Challenge Received
+17:59:43.801 [TX -> SERVER] {"type": "auth_response", "vin": "VH_FOTAPOC_BF6EEAF3", "response": "19ee9cd4a2805dc54a80907a6fec4f481795d9b369f4b3c9978fa4aff9e587b2"}
+17:59:44.038 [RX <- SERVER] {"type": "auth_passed"}
+17:59:44.039 [TBM] [2026-12-16 17:59:44] SERVER RX: {"type": "auth_passed"}
+17:59:44.039 [TBM] AUTHENTICATION PASSED
+17:59:44.039 [TBM] Waiting for approval...
+17:59:44.153 [RX <- SERVER] {"type": "approved"}
+17:59:44.153 [TBM] [2026-12-16 17:59:44] SERVER RX: {"type": "approved"}
+17:59:44.153 [TBM] VEHICLE CONNECTION APPROVED
+17:59:44.154 [TBM] Waiting for campaigns...
+17:59:53.562 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+17:59:56.077 [SGW] 17:59:55.976686 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.1.100 -> 192.168.4.112 | ICMP echo request | 98 bytes
+17:59:56.378 [SGW] 17:59:55.976838 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112 -> 192.168.1.100 | ICMP echo reply | 98 bytes
+17:59:57.072 [SGW] 17:59:56.999803 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.1.100 -> 192.168.4.112 | ICMP echo request | 98 bytes
+17:59:57.372 [SGW] 17:59:56.999953 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112 -> 192.168.1.100 | ICMP echo reply | 98 bytes
+17:59:58.072 [SGW] 17:59:58.023803 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.1.100 -> 192.168.4.112 | ICMP echo request | 98 bytes
+17:59:58.372 [SGW] 17:59:58.023950 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112 -> 192.168.1.100 | ICMP echo reply | 98 bytes
+17:59:59.072 [SGW] 17:59:59.047806 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.1.100 -> 192.168.4.112 | ICMP echo request | 98 bytes
+17:59:59.372 [SGW] 17:59:59.047950 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112 -> 192.168.1.100 | ICMP echo reply | 98 bytes
+18:00:00.172 [SGW] 18:00:00.071801 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.1.100 -> 192.168.4.112 | ICMP echo request | 98 bytes
+18:00:00.472 [SGW] 18:00:00.071951 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112 -> 192.168.1.100 | ICMP echo reply | 98 bytes
+18:00:01.172 [SGW] 18:00:01.095813 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.1.100 -> 192.168.4.112 | ICMP echo request | 98 bytes
+18:00:01.472 [SGW] 18:00:01.095959 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112 -> 192.168.1.100 | ICMP echo reply | 98 bytes
+18:00:02.172 [SGW] 18:00:02.119805 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.1.100 -> 192.168.4.112 | ICMP echo request | 98 bytes
+18:00:02.472 [SGW] 18:00:02.119954 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112 -> 192.168.1.100 | ICMP echo reply | 98 bytes
+18:00:03.563 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:00:13.563 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:00:23.563 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:00:33.563 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:00:43.564 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:00:53.564 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:01:03.564 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:01:13.565 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:01:23.565 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:01:25.872 [SGW] 18:01:25.778789 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:5001 -> 192.168.1.100:5000 | TCP [SYN] payload 0 | 60 bytes
+18:01:26.172 [SGW] 18:01:25.778825 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.1.100:5000 -> 192.168.4.112:5001 | TCP [ACK,RST] payload 0 | 54 bytes
+18:01:33.565 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:01:43.566 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:01:53.566 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:02:03.566 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:02:13.567 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:02:23.567 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:02:33.567 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:02:43.568 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:02:53.568 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:03:03.568 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:03:13.569 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:03:23.569 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:03:33.569 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:03:43.570 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:03:53.570 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:04:03.570 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:04:13.571 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:04:23.571 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:04:33.571 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:04:43.571 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:04:53.572 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:05:03.572 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:05:13.572 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:05:23.573 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:05:33.573 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:05:43.573 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:05:53.574 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:06:03.574 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:06:05.872 [SGW] 18:06:05.774873 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:5001 -> 192.168.1.100:5000 | TCP [SYN] payload 0 | 60 bytes
+18:06:05.872 [SGW] 18:06:05.774922 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.1.100:5000 -> 192.168.4.112:5001 | TCP [SYN,ACK] payload 0 | 58 bytes
+18:06:05.872 [SGW] 18:06:05.775056 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:5001 -> 192.168.1.100:5000 | TCP [ACK] payload 0 | 60 bytes
+18:06:05.872 [SGW] 18:06:05.778776 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.1.100:5000 -> 192.168.4.112:5001 | TCP [ACK,FIN] payload 0 | 54 bytes
+18:06:06.172 [SGW] 18:06:05.778920 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:5001 -> 192.168.1.100:5000 | TCP [ACK] payload 0 | 60 bytes
+18:06:06.272 [SGW] 18:06:06.175829 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:5001 -> 192.168.1.100:5000 | TCP [ACK] payload 256 | 310 bytes
+18:06:06.572 [SGW] 18:06:06.175861 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.1.100:5000 -> 192.168.4.112:5001 | TCP [RST] payload 0 | 54 bytes
+18:06:13.574 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:06:23.575 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:06:33.575 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:06:43.575 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:06:53.576 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:07:03.576 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:07:13.576 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:07:23.577 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:07:33.577 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:07:43.577 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:07:53.578 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:08:03.578 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:08:13.578 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:08:23.579 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:08:33.579 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:08:43.579 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:08:53.580 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:09:03.580 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:09:13.580 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:09:23.581 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:09:33.581 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:09:43.581 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:09:53.582 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:10:03.582 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:10:13.582 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:10:23.583 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:10:33.583 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:10:40.736 [TBM] Disconnected from server
+18:10:40.736 [TBM] Close code : None
+18:10:40.736 [TBM] Close message : None
+18:10:40.736 [CAPTURE] 23 packets captured
+18:10:40.738 [CAPTURE] 23 packets received by filter
+18:10:40.738 [CAPTURE] 0 packets dropped by kernel
+18:10:40.738 [CAPTURE] 23 packets captured
+18:10:40.738 [CAPTURE] 23 packets received by filter
+18:10:40.738 [CAPTURE] 0 packets dropped by kernel
+18:10:40.801 [CAPTURE] Stopped. SGW packets seen: 23
+18:10:44.956 [CAPTURE] editcap not found; capture saved in pcap format
+18:10:45.585 [CAPTURE] Server upload failed: HTTPError: 400 Client Error: Bad Request for url: https://fota-server-v2-0.onrender.com/upload_capture
