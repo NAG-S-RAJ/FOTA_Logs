@@ -1,0 +1,132 @@
+18:44:25.941 [TBM] Device ID : 0c9b5199d0294ce6ba2bc131bf6eeaf3
+18:44:25.941 [TBM] VIN : VH_FOTAPOC_BF6EEAF3
+18:44:25.941 [TBM] SERVER_WS = wss://fota-server-v2-0.onrender.com/ws
+18:44:25.941 [TBM] DOWNLOAD_DIR = /home/admin/Downloads
+18:44:26.150 [SGW] DNS responder ready on 192.168.1.100:53: certmanager.stage.nafta.fcagsdp.com -> 10.187.104.92
+18:44:26.150 [SGW] TCP file receiver ready on 192.168.1.100:5000; saving to /home/admin/Downloads
+18:44:26.150 [SGW] SGW network capture: sgw-network-20261216-184425-4320.pcap
+18:44:26.157 [CAPTURE] Started on eth0 filter='ether host ec:fa:03:00:cb:11 and not ether proto 0x88f7' file=/tmp/tbm_capture_20261216_184425.pcap
+18:44:26.158 [TBM] Connecting to FOTA Server...
+18:44:26.397 [CAPTURE] tcpdump: verbose output suppressed, use -v[v]... for full protocol decode
+18:44:26.397 [CAPTURE] tcpdump: listening on eth0, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+18:44:26.398 [CAPTURE] listening on eth0, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+18:44:27.493 [TBM] Vehicle Bootup
+18:44:27.493 [TX -> SERVER] {"type": "register_request", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:44:27.493 [TBM] Connection request sent
+18:44:27.712 [RX <- SERVER] {"type": "challenge", "challenge": "16b42d213348f353ae089feeb339f90a"}
+18:44:27.712 [TBM] [2026-12-16 18:44:27] SERVER RX: {"type": "challenge", "challenge": "16b42d213348f353ae089feeb339f90a"}
+18:44:27.712 [TBM] Authentication Challenge Received
+18:44:27.712 [TX -> SERVER] {"type": "auth_response", "vin": "VH_FOTAPOC_BF6EEAF3", "response": "0548a101560974697cb4a29b4de59dc25f122eba33e53037304a699d1bdbe811"}
+18:44:27.933 [RX <- SERVER] {"type": "auth_passed"}
+18:44:27.933 [TBM] [2026-12-16 18:44:27] SERVER RX: {"type": "auth_passed"}
+18:44:27.933 [TBM] AUTHENTICATION PASSED
+18:44:27.933 [TBM] Waiting for approval...
+18:44:28.036 [RX <- SERVER] {"type": "approved"}
+18:44:28.036 [TBM] [2026-12-16 18:44:28] SERVER RX: {"type": "approved"}
+18:44:28.036 [TBM] VEHICLE CONNECTION APPROVED
+18:44:28.036 [TBM] Waiting for campaigns...
+18:44:47.494 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:45:07.494 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:45:27.494 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:45:47.495 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:46:07.495 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:46:27.495 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:46:47.496 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:47:07.496 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:47:27.496 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:47:47.497 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:48:07.497 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:48:27.497 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:48:47.498 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:49:07.498 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:49:27.499 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:49:47.499 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:50:07.499 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:50:27.500 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:50:47.500 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:51:07.501 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:51:27.501 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:51:47.502 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:52:07.502 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:52:27.504 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:52:47.504 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:53:07.504 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:53:27.505 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:53:47.505 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:54:07.506 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:54:27.506 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:54:47.506 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:55:07.507 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:55:21.532 [SGW] TCP 3-way handshake complete with 192.168.4.112:5001; waiting for file
+18:55:21.557 [SGW] 18:55:21.531853 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:5001 -> 192.168.1.100:5000 | TCP [SYN] payload 0 | 60 bytes
+18:55:21.558 [SGW] 18:55:21.531925 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.1.100:5000 -> 192.168.4.112:5001 | TCP [SYN,ACK] payload 0 | 58 bytes
+18:55:21.858 [SGW] 18:55:21.532056 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:5001 -> 192.168.1.100:5000 | TCP [ACK] payload 0 | 60 bytes
+18:55:21.957 [SGW] 18:55:21.932778 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:5001 -> 192.168.1.100:5000 | TCP [ACK] payload 256 | 310 bytes
+18:55:22.157 [SGW] 18:55:21.932834 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.1.100:5000 -> 192.168.4.112:5001 | TCP [ACK] payload 0 | 54 bytes
+18:55:22.157 [SGW] 18:55:22.133146 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:5001 -> 192.168.1.100:5000 | TCP [ACK] payload 107 | 161 bytes
+18:55:22.333 [SGW] TCP file received: /home/admin/Downloads/sgw-aj8mukox.bin (363 bytes); no acknowledgement sent
+18:55:22.357 [SGW] 18:55:22.133191 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.1.100:5000 -> 192.168.4.112:5001 | TCP [ACK] payload 0 | 54 bytes
+18:55:22.357 [SGW] 18:55:22.333452 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:5001 -> 192.168.1.100:5000 | TCP [ACK,FIN] payload 0 | 60 bytes
+18:55:22.357 [SGW] 18:55:22.334081 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.1.100:5000 -> 192.168.4.112:5001 | TCP [ACK,FIN] payload 0 | 54 bytes
+18:55:22.634 [SGW] TCP 3-way handshake complete with 192.168.4.112:5001; waiting for file
+18:55:22.657 [SGW] 18:55:22.334220 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:5001 -> 192.168.1.100:5000 | TCP [ACK] payload 0 | 60 bytes
+18:55:22.657 [SGW] 18:55:22.633925 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:5001 -> 192.168.1.100:5000 | TCP [SYN] payload 0 | 60 bytes
+18:55:22.657 [SGW] 18:55:22.633996 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.1.100:5000 -> 192.168.4.112:5001 | TCP [SYN,ACK] payload 0 | 58 bytes
+18:55:22.958 [SGW] 18:55:22.634126 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:5001 -> 192.168.1.100:5000 | TCP [ACK] payload 0 | 60 bytes
+18:55:23.057 [SGW] 18:55:23.034840 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:5001 -> 192.168.1.100:5000 | TCP [ACK] payload 256 | 310 bytes
+18:55:23.257 [SGW] 18:55:23.034890 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.1.100:5000 -> 192.168.4.112:5001 | TCP [ACK] payload 0 | 54 bytes
+18:55:23.257 [SGW] 18:55:23.235312 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:5001 -> 192.168.1.100:5000 | TCP [ACK] payload 105 | 159 bytes
+18:55:23.437 [SGW] TCP file received: /home/admin/Downloads/sgw-idapd2lo.bin (361 bytes); no acknowledgement sent
+18:55:23.457 [SGW] 18:55:23.235373 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.1.100:5000 -> 192.168.4.112:5001 | TCP [ACK] payload 0 | 54 bytes
+18:55:23.457 [SGW] 18:55:23.435604 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:5001 -> 192.168.1.100:5000 | TCP [ACK,FIN] payload 0 | 60 bytes
+18:55:23.457 [SGW] 18:55:23.437970 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.1.100:5000 -> 192.168.4.112:5001 | TCP [ACK,FIN] payload 0 | 54 bytes
+18:55:23.758 [SGW] 18:55:23.438118 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:5001 -> 192.168.1.100:5000 | TCP [ACK] payload 0 | 60 bytes
+18:55:27.507 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:55:42.561 [SGW] 18:55:42.256726 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:127 -> 192.168.4.35:53 | UDP payload 53 | DNS | 95 bytes
+18:55:47.507 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:56:07.508 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:56:27.508 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:56:47.508 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:57:07.509 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:57:27.509 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:57:47.509 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:58:07.510 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:58:27.510 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:58:44.457 [SGW] TCP 3-way handshake complete with 192.168.4.112:5001; waiting for file
+18:58:44.457 [SGW] 18:58:44.456275 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:5001 -> 192.168.1.100:5000 | TCP [SYN] payload 0 | 60 bytes
+18:58:44.457 [SGW] 18:58:44.456351 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.1.100:5000 -> 192.168.4.112:5001 | TCP [SYN,ACK] payload 0 | 58 bytes
+18:58:44.758 [SGW] 18:58:44.456486 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:5001 -> 192.168.1.100:5000 | TCP [ACK] payload 0 | 60 bytes
+18:58:44.857 [SGW] 18:58:44.857285 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:5001 -> 192.168.1.100:5000 | TCP [ACK] payload 256 | 310 bytes
+18:58:45.157 [SGW] 18:58:44.857347 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.1.100:5000 -> 192.168.4.112:5001 | TCP [ACK] payload 0 | 54 bytes
+18:58:45.157 [SGW] 18:58:45.057753 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:5001 -> 192.168.1.100:5000 | TCP [ACK] payload 107 | 161 bytes
+18:58:45.258 [SGW] TCP file received: /home/admin/Downloads/sgw-fcw8v04r.bin (363 bytes); no acknowledgement sent
+18:58:45.357 [SGW] 18:58:45.057812 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.1.100:5000 -> 192.168.4.112:5001 | TCP [ACK] payload 0 | 54 bytes
+18:58:45.357 [SGW] 18:58:45.258023 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:5001 -> 192.168.1.100:5000 | TCP [ACK,FIN] payload 0 | 60 bytes
+18:58:45.357 [SGW] 18:58:45.258453 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.1.100:5000 -> 192.168.4.112:5001 | TCP [ACK,FIN] payload 0 | 54 bytes
+18:58:45.559 [SGW] TCP 3-way handshake complete with 192.168.4.112:5001; waiting for file
+18:58:45.657 [SGW] 18:58:45.258599 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:5001 -> 192.168.1.100:5000 | TCP [ACK] payload 0 | 60 bytes
+18:58:45.657 [SGW] 18:58:45.558541 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:5001 -> 192.168.1.100:5000 | TCP [SYN] payload 0 | 60 bytes
+18:58:45.658 [SGW] 18:58:45.558612 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.1.100:5000 -> 192.168.4.112:5001 | TCP [SYN,ACK] payload 0 | 58 bytes
+18:58:45.958 [SGW] 18:58:45.558743 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:5001 -> 192.168.1.100:5000 | TCP [ACK] payload 0 | 60 bytes
+18:58:46.057 [SGW] 18:58:45.959476 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:5001 -> 192.168.1.100:5000 | TCP [ACK] payload 256 | 310 bytes
+18:58:46.257 [SGW] 18:58:45.959539 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.1.100:5000 -> 192.168.4.112:5001 | TCP [ACK] payload 0 | 54 bytes
+18:58:46.258 [SGW] 18:58:46.159899 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:5001 -> 192.168.1.100:5000 | TCP [ACK] payload 105 | 159 bytes
+18:58:46.360 [SGW] TCP file received: /home/admin/Downloads/sgw-vq1eqakx.bin (361 bytes); no acknowledgement sent
+18:58:46.457 [SGW] 18:58:46.159957 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.1.100:5000 -> 192.168.4.112:5001 | TCP [ACK] payload 0 | 54 bytes
+18:58:46.457 [SGW] 18:58:46.360183 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:5001 -> 192.168.1.100:5000 | TCP [ACK,FIN] payload 0 | 60 bytes
+18:58:46.457 [SGW] 18:58:46.361022 ec:fa:03:00:c6:11 -> SGW | IPv4 192.168.1.100:5000 -> 192.168.4.112:5001 | TCP [ACK,FIN] payload 0 | 54 bytes
+18:58:46.758 [SGW] 18:58:46.361177 SGW -> ec:fa:03:00:c6:11 | IPv4 192.168.4.112:5001 -> 192.168.1.100:5000 | TCP [ACK] payload 0 | 60 bytes
+18:58:47.511 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:59:07.511 [TX -> SERVER] {"type": "heartbeat", "vin": "VH_FOTAPOC_BF6EEAF3"}
+18:59:13.380 [TBM] Disconnected from server
+18:59:13.380 [TBM] Close code : 1000
+18:59:13.380 [TBM] Close message : None
+18:59:13.381 [CAPTURE] 41 packets captured
+18:59:13.381 [CAPTURE] 41 packets received by filter
+18:59:13.381 [CAPTURE] 0 packets dropped by kernel
+18:59:13.383 [CAPTURE] 41 packets captured
+18:59:13.383 [CAPTURE] 41 packets received by filter
+18:59:13.383 [CAPTURE] 0 packets dropped by kernel
+18:59:13.413 [CAPTURE] Stopped. SGW packets seen: 41
+18:59:21.627 [CAPTURE] editcap not found; capture saved in pcap format
+18:59:22.709 [CAPTURE] Server upload failed: HTTPError: 400 Client Error: Bad Request for url: https://fota-server-v2-0.onrender.com/upload_capture
